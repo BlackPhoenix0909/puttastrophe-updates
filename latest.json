@@ -1,0 +1,16 @@
+{
+  "version": "0.4.0",
+  "net": 4,
+  "shell": 45,
+  "file": "puttastrophe-0.4.0.asar",
+  "size": 5177276,
+  "sha256": "06dcfa4e04774bab5620cd83010f9dede5d6ce15d0955e5c3b48a191ce452719",
+  "notes": [
+    "Zu mehreren an einem PC: geteilter Bildschirm mit Controller, auch zusammen mit Online-Freunden",
+    "Räume im eigenen Netzwerk ohne Internet",
+    "Grafikstufe NASA",
+    "13 Bälle und 9 Schläger zum Freispielen",
+    "Spielart ohne Checkpoints",
+    "Updates direkt im Spiel"
+  ]
+}
