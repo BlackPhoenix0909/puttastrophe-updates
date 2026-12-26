@@ -1,12 +1,16 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "net": 4,
   "shell": 45,
-  "file": "puttastrophe-0.4.1.asar",
-  "size": 12549696,
-  "sha256": "145b87d55de30661050dd13ee0ebeae4a4ee5e46b9af57730291f72ebd4558d2",
+  "file": "puttastrophe-0.4.2.asar",
+  "size": 12570669,
+  "sha256": "65dab5b45b1b071aac15f36edad5e436abc81e244c093a997e37f7e25852d4bf",
   "notes": [
-    "Eigene Musik für jede Umgebung: Wüste, Wald, Berge, Vulkan und Mond",
-    "Höchstens 2 Boxhandschuhe pro Spieler auf der Bahn"
+    "Neue Startanimation: Phoenix Studios und der Puttastrophe-Schriftzug",
+    "Neues Hauptmenü, neue Lobby und aufgeräumte Einstellungen",
+    "Anleitung in vier kurzen Seiten mit Steuerung für Maus und Controller",
+    "Alle Hindernisse treffen jetzt auch den, der sie aufgestellt hat",
+    "Hardcore: höchstens 2 Hindernisse von jeder Sorte pro Spieler",
+    "Neue Updates werden schneller gefunden"
   ]
 }
