@@ -1,16 +1,15 @@
 {
-  "version": "0.4.2",
+  "version": "0.5.0",
   "net": 4,
   "shell": 45,
-  "file": "puttastrophe-0.4.2.asar",
-  "size": 12570669,
-  "sha256": "65dab5b45b1b071aac15f36edad5e436abc81e244c093a997e37f7e25852d4bf",
+  "file": "puttastrophe-0.5.0.asar",
+  "size": 12615367,
+  "sha256": "6f5912c2bc68cb56f86fa68e3323efdaf9eb6353e0b80fe8154c560c69ca935e",
   "notes": [
-    "Neue Startanimation: Phoenix Studios und der Puttastrophe-Schriftzug",
-    "Neues Hauptmenü, neue Lobby und aufgeräumte Einstellungen",
-    "Anleitung in vier kurzen Seiten mit Steuerung für Maus und Controller",
-    "Alle Hindernisse treffen jetzt auch den, der sie aufgestellt hat",
-    "Hardcore: höchstens 2 Hindernisse von jeder Sorte pro Spieler",
-    "Neue Updates werden schneller gefunden"
+    "Shop im Hauptmenü mit 6 aufwendigen Bällen und 4 Schlägern, alle bewegt",
+    "Skin-Editor: Male direkt auf deinen 3D-Ball und stell dir einen Schläger zusammen",
+    "Gutscheine lassen sich im Shop einlösen. Der Verkauf hat noch nicht begonnen",
+    "Eigene Hindernisse kannst du anklicken und wieder löschen, auch aus früheren Runden",
+    "Damit alle die neuen Skins sehen und löschen können, brauchen alle dieses Update"
   ]
 }
