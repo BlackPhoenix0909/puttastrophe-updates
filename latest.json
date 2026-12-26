@@ -1,15 +1,18 @@
 {
-  "version": "0.5.0",
-  "net": 4,
+  "version": "0.6.0",
+  "net": 5,
   "shell": 45,
-  "file": "puttastrophe-0.5.0.asar",
-  "size": 12615367,
-  "sha256": "6f5912c2bc68cb56f86fa68e3323efdaf9eb6353e0b80fe8154c560c69ca935e",
+  "file": "puttastrophe-0.6.0.asar",
+  "size": 13799525,
+  "sha256": "2569c27d6a936b149f8e1fe7985c62aa01bb2a65ca56d838a305064fc7e3e805",
   "notes": [
-    "Shop im Hauptmenü mit 6 aufwendigen Bällen und 4 Schlägern, alle bewegt",
-    "Skin-Editor: Male direkt auf deinen 3D-Ball und stell dir einen Schläger zusammen",
-    "Gutscheine lassen sich im Shop einlösen. Der Verkauf hat noch nicht begonnen",
-    "Eigene Hindernisse kannst du anklicken und wieder löschen, auch aus früheren Runden",
-    "Damit alle die neuen Skins sehen und löschen können, brauchen alle dieses Update"
+    "Alle müssen auf 0.6.0 sein, um zusammen zu spielen",
+    "Vier neue Bahnteile: Wendelrutsche, Trampolinpark, Drachenmaul und Abrissbirnen",
+    "Über 20 große Hingucker in allen Umgebungen, vom Piratenschiff bis zum UFO",
+    "Sieben Effekte beim Einlochen im Shop",
+    "Punkte nach Fortschritt, auch wenn du das Loch nicht schaffst",
+    "Neue Soundeffekte und eigene Geräuschkulisse je Umgebung",
+    "Filter im Skin-Editor, und Skins von Mitspielern lassen sich ausblenden",
+    "Was deinen Ball verdeckt, wird durchsichtig"
   ]
 }
